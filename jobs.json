@@ -1,12 +1,23 @@
 {
  "bench": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "7d",
+  "kind": "script",
+  "last_end": "2026-12-30T07:57:51Z",
+  "last_start": "2026-12-30T07:57:19Z",
+  "last_status": "needs-setup",
   "missing": [
    "MODAL_PROXY_KEY (for gpu on modal)",
    "MODAL_PROXY_SECRET (for gpu on modal)",
    "KAGGLE_API_TOKEN (for gpu on kaggle)",
    "NGROK_AUTHTOKEN (for gpu on kaggle)",
    "GPU_ENDPOINT_KEY (for gpu on kaggle)"
-  ]
+  ],
+  "next_try": null,
+  "reason": "add the secret MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (for gpu on kaggle",
+  "run": "52707264558",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
@@ -20,7 +31,18 @@
   ]
  },
  "scout": {
-  "missing": []
+  "defer_since": null,
+  "defers": 0,
+  "every": "7d",
+  "kind": "script",
+  "last_end": "2026-12-30T07:57:51Z",
+  "last_start": "2026-12-30T07:57:23Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "52707264558",
+  "waiting": {}
  },
  "site": {
   "defer_since": null,
