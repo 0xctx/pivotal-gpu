@@ -3,8 +3,8 @@
   "bench": {
    "every": "7d",
    "kind": "script",
-   "last_end": "2026-12-30T07:57:51Z",
-   "last_start": "2026-12-30T07:57:19Z",
+   "last_end": "2026-12-31T11:03:11Z",
+   "last_start": "2026-12-31T11:02:58Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (for gpu on kaggle",
@@ -104,8 +104,29 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-31T11:02:58Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "bench",
+   "leg": "bench-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (for gpu on kaggle",
+   "review": null,
+   "rounds": null,
+   "run": "52952830178",
+   "start": "2026-12-31T11:02:58Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-30T07:57:51Z"
+ "updated": "2026-12-31T11:03:11Z"
 }
