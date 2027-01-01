@@ -82,5 +82,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "bench-1",
+"job": "bench",
+"status": "needs-setup",
+"start": "2027-01-01T17:29:32Z",
+"end": "2027-01-01T17:29:32Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "53173406816",
+"reason": "add the secret MODAL_PROXY_KEY (for gpu on modal), MODAL_PROXY_SECRET (for gpu on modal), KAGGLE_API_TOKEN (for gpu on kaggle), NGROK_AUTHTOKEN (for gpu on kaggle), GPU_ENDPOINT_KEY (for gpu on kaggle",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
